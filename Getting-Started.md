@@ -1,9 +1,9 @@
-### Installation
+#### Installation
 To install NLoad via [NuGet](http://www.nuget.org/packages/NLoad), run the following command in the Package Manager Console
 ```
 Install-Package NLoad
 ```
-### Usage
+#### Usage
 Implement a test class
 ```csharp
 public class MyTest : ITest
