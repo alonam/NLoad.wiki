@@ -30,10 +30,17 @@ var loadTest = NLoad.Test<MyTest>()
 
 var result = loadTest.Run();
 ```
-Result
+#### Result
 
 * Total Errors
 * Total Runtime
 * Total Iterations
 * Min/Max/Average Throughput
 * Min/Max/Average Response Time
+
+#### Events
+
+
+Event       | Description        
+------------|--------------------
+OnHeartbeat | Occurs every second
