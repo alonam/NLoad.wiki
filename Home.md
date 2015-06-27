@@ -1,3 +1,3 @@
 Welcome to NLoad Documentation
 
-[Getting Started]()
+* [Getting Started](https://github.com/NLoad/NLoad/wiki/Getting-Started)
