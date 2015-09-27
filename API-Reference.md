@@ -10,6 +10,9 @@
 
 #### Events
 
-Event       | Description        
-------------|--------------------
-OnHeartbeat | Occurs every second
+Event| Description        
+-----|------------
+Heartbeat | Fired every one second
+Starting | Fired when the load test is starting
+Finished | Fired when the load test completes
+Aborted | Fired when the load test is aborted
